@@ -1,0 +1,428 @@
+[
+{
+    "patient_id": "P002",
+    "pseudo_name": "Abdulrahman_Mohammad",
+    "bed": "Unknown",
+    "sex": "M",
+    "date_of_birth": "1950-01-01 00:00",
+    "admission_dx": "Lobar Pneumonia",
+    "last_update": "2025-10-14 12:00",
+    "vitals": [
+        {"code": "heart_rate","label": "HR","value": 100.0,"unit": "bpm","timestamp": "2025-10-14 12:00"},
+        {"code": "bp_systolic","label": "SBP","value": 145.0,"unit": "mmHg","timestamp": "2025-10-14 12:00"},
+        {"code": "bp_diastolic","label": "DBP","value": 87.0,"unit": "mmHg","timestamp": "2025-10-14 12:00"},
+        {"code": "temperature","label": "Temp","value": 38.0,"unit": "C","timestamp": "2025-10-14 12:00"},
+        {"code": "respiratory_rate","label": "RR","value": 23.0,"unit": "breaths/min","timestamp": "2025-10-14 12:00"},
+        {"code": "height", "label": "Height", "value": 175, "unit": "cm", "timestamp": "2025-10-14 12:00"},
+
+        {"code": "weight", "label": "Weight", "value": 70, "unit": "kg", "timestamp": "2025-10-14 12:00"},
+        {"code": "bmi", "label": "BMI", "value": 22.9, "unit": "kg/m²", "timestamp": "2025-10-14 12:00"}
+    ],
+    "labs": [
+        {"name": "WBC","value": 15.0,"unit": "x10^3/uL","timestamp": "2025-10-14 12:00","reference_range": "4.0-11.0"},
+        {"name": "Potassium","value": 2.7,"unit": "mmol/L","timestamp": "2025-10-14 12:00","reference_range": "3.5-5.0"},
+        {"name": "Sodium","value": 135,"unit": "mmol/L","timestamp": "2025-10-14 12:00","reference_range": "135-145"},
+        {"name": "CRP","value": 50,"unit": "mg/L","timestamp": "2025-10-14 12:00","reference_range": "0-10"},
+        {"name": "ABG_pH","value": 7.34,"unit": "","timestamp": "2025-10-14 12:00","reference_range": "7.35-7.45"},
+        {"name": "ABG_CO2","value": 50,"unit": "mmHg","timestamp": "2025-10-14 12:00","reference_range": "35-45"},
+        {"name": "ABG_PO2","value": 67,"unit": "mmHg","timestamp": "2025-10-14 12:00","reference_range": "75-100"},
+        {"name": "ABG_HCO3","value": 19,"unit": "mmol/L","timestamp": "2025-10-14 12:00","reference_range": "22-28"}
+    ],
+    "meds": [
+        {"name": "Potassium Chloride","dose": "40 meq/24h","route": "IV","frequency": "continuous","start_time": "2025-10-14 12:00"},
+        {"name": "Tazocin","dose": "4.5 g *4","route": "IV","frequency": "according to GFR and age","start_time": "2025-10-14 12:00"}
+    ],
+    "imaging": [
+        {"modality": "Chest X-ray","datetime": "2025-10-14 12:00","report_summary": "Left sided basal consolidation, waiting official report"}
+    ],
+    "events": [],
+    "nurse_note": "Patient conscious and alert. Chest: bilateral wheezy. Heart: regular. CNS: no focal neurological symptoms. Lower limbs: no edema. Urine output: 2000 cc/24hr."
+}
+
+,
+
+  {
+    "patient_id": "P003",
+    "pseudo_name": "Patient_3",
+    "bed": "18B",
+    "sex": "M",
+    "date_of_birth": "1999-10-17 14:35",
+    "admission_dx": "Sepsis",
+    "last_update": "2025-10-10 14:35",
+    "vitals": [
+      {
+        "code": "heart_rate",
+        "label": "HR",
+        "value": 131.0,
+        "unit": "bpm",
+        "timestamp": "2025-10-09 09:08"
+      },
+      {
+        "code": "bp_systolic",
+        "label": "SBP",
+        "value": 89.0,
+        "unit": "mmHg",
+        "timestamp": "2025-10-07 23:58"
+      },
+      {
+        "code": "bp_diastolic",
+        "label": "DBP",
+        "value": 44.0,
+        "unit": "mmHg",
+        "timestamp": "2025-10-08 21:40"
+      },
+      {
+        "code": "temperature",
+        "label": "Temp",
+        "value": 38.0,
+        "unit": "C",
+        "timestamp": "2025-10-09 04:59"
+      },
+      {
+        "code": "spo2",
+        "label": "SpO₂",
+        "value": 89.2,
+        "unit": "%",
+        "timestamp": "2025-10-07 15:56"
+      }
+    ],
+    "labs": [
+      {
+        "name": "WBC",
+        "value": 12.3,
+        "unit": "x10^3/uL",
+        "timestamp": "2025-10-07 19:37",
+        "reference_range": "4.0-11.0"
+      },
+      {
+        "name": "Potassium",
+        "value": 4.1,
+        "unit": "mmol/L",
+        "timestamp": "2025-10-08 22:18",
+        "reference_range": "3.5-5.0"
+      },
+      {
+        "name": "Creatinine",
+        "value": 2.0,
+        "unit": "mg/dL",
+        "timestamp": "2025-10-10 11:50",
+        "reference_range": "0.7-1.3"
+      },
+      {
+        "name": "Hemoglobin",
+        "value": 14.8,
+        "unit": "g/dL",
+        "timestamp": "2025-10-09 16:56",
+        "reference_range": "12-16"
+      }
+    ],
+    "meds": [
+      {
+        "name": "Norepinephrine",
+        "dose": "5 mcg/min",
+        "route": "IV",
+        "frequency": "continuous",
+        "start_time": "2025-10-10 11:29"
+      },
+      {
+        "name": "Ceftriaxone",
+        "dose": "2 g",
+        "route": "IV",
+        "frequency": "q24h",
+        "start_time": "2025-10-09 12:28"
+      }
+    ],
+    "imaging": [
+      {
+        "modality": "CXR",
+        "datetime": "2025-10-09 02:54",
+        "report_summary": "Clear lungs"
+      },
+      {
+        "modality": "CT Abdomen",
+        "datetime": "2025-10-06 18:27",
+        "report_summary": "Normal"
+      },
+      {
+        "modality": "Echocardiogram",
+        "datetime": "2025-10-07 05:25",
+        "report_summary": "EF 35%"
+      }
+    ],
+    "events": [
+      {
+        "timestamp": "2025-10-10 02:29",
+        "type": "Desaturation",
+        "value": null,
+        "details": null
+      },
+      {
+        "timestamp": "2025-10-09 21:05",
+        "type": "Sedation adjusted",
+        "value": null,
+        "details": null
+      }
+    ],
+    "nurse_note": "Patient stable overnight."
+  },
+  {
+  "patient_id": "P004",
+  "pseudo_name": "Layla Nasser",
+  "bed": "12B",
+  "sex": "F",
+  "date_of_birth": "1985-04-23T09:15:00",
+  "admission_dx": "Community-acquired pneumonia",
+  "last_update": "2025-10-18T10:00:00",
+  "vitals": [
+    {"code": "height", "label": "Height", "value": 165.0, "unit": "cm", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "weight", "label": "Weight", "value": 60.0, "unit": "kg", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "bmi", "label": "BMI", "value": 22.0, "unit": "kg/m²", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "heart_rate", "label": "HR", "value": 86.0, "unit": "bpm", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 120.0, "unit": "mmHg", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "bp_diastolic", "label": "DBP", "value": 78.0, "unit": "mmHg", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "temperature", "label": "Temp", "value": 37.3, "unit": "°C", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 19.0, "unit": "breaths/min", "timestamp": "2025-10-18T10:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 97.0, "unit": "%", "timestamp": "2025-10-18T10:00:00"}
+  ],
+  "labs": [
+    {"name": "WBC", "value": 10.5, "unit": "x10^3/uL", "timestamp": "2025-10-18T10:00:00", "reference_range": "4.0–11.0"},
+    {"name": "CRP", "value": 20.0, "unit": "mg/L", "timestamp": "2025-10-18T10:00:00", "reference_range": "0–10"},
+    {"name": "Potassium", "value": 3.6, "unit": "mmol/L", "timestamp": "2025-10-18T10:00:00", "reference_range": "3.5–5.0"},
+    {"name": "Sodium", "value": 139.0, "unit": "mmol/L", "timestamp": "2025-10-18T10:00:00", "reference_range": "135–145"},
+    {"name": "Creatinine", "value": 0.9, "unit": "mg/dL", "timestamp": "2025-10-18T10:00:00", "reference_range": "0.6–1.3"}
+  ],
+  "meds": [
+    {"name": "Ceftriaxone", "dose": "2 g IV q24h", "route": "IV", "frequency": "q24h", "start_time": "2025-10-17T12:00:00"},
+    {"name": "Paracetamol", "dose": "1 g IV q8h", "route": "IV", "frequency": "q8h", "start_time": "2025-10-17T12:00:00"}
+  ],
+  "imaging": [
+    {"modality": "Chest X-ray", "datetime": "2025-10-17T12:00:00", "report_summary": "Mild right lower lobe infiltrate, improving"}
+  ],
+  "events": [
+    {"type": "Pain Assessment", "value": 1, "details": "CPOT scale", "timestamp": "2025-10-18T08:00:00"},
+    {"type": "Feeding", "value": "Oral diet tolerated", "details": "Patient eating without issues", "timestamp": "2025-10-18T08:00:00"},
+    {"type": "Activity", "value": "Sitting in bed", "details": "Physiotherapy tolerated", "timestamp": "2025-10-18T08:00:00"}
+  ],
+  "nurse_note": "1. Patient is alert, oriented, and comfortable, sitting in bed with assistance.2. Vital signs stable: HR 86 bpm, BP 120/78 mmHg, Temp 37.3 °C, RR 19 breaths/min, SpO₂ 97% on room air.  3. Weight 60 kg, height 165 cm, BMI 22.0 kg/m².   4.  Nutritional status normal; tolerating oral diet well with no nausea, vomiting, or abdominal distension. 5. Caloric requirement estimated 1800 kcal/day, protein goal 60 g/day. 6. Aspiration risk low. Labs within normal limits: K⁺ 3.6 mmol/L, Na⁺ 139 mmol/L, creatinine 0.9 mg/dL, WBC 10.5 x10³/uL, CRP 20 mg/L. 7. Pain assessed via CPOT (score 1/8), receiving Paracetamol 1 g IV q8h PRN; analgesia adequate, no signs of over- or under-treatment.  8. No sedation required; RASS N/A. DVT/PE risk low; patient mobilizing with physiotherapy, no pharmacologic thromboprophylaxis indicated. 9. Head-of-bed maintained at 30° for comfort and low aspiration prevention. Stress ulcer prophylaxis not indicated. 10. Blood glucose within normal limits; no insulin required. Patient breathing spontaneously, no ventilatory support needed, SpO₂ 97%. 11. Bowel sounds present; normal bowel movement pattern. 12. No indwelling catheter; urine output adequate. Current medications reviewed—Ceftriaxone 2 g IV q24h continued for pneumonia, Paracetamol for pain. 13. No drug de-escalation required."
+}
+
+,
+  {
+  "patient_id": "P005",
+  "pseudo_name": "Omar Khaled",
+  "bed": "18C",
+  "sex": "M",
+  "date_of_birth": "1978-06-02T08:00:00",
+  "admission_dx": "Electrolyte imbalance (hypomagnesemia)",
+  "last_update": "2025-10-18T09:00:00",
+  "vitals": [
+    {"code": "heart_rate", "label": "HR", "value": 80.0, "unit": "bpm", "timestamp": "2025-10-18T09:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 118.0, "unit": "mmHg", "timestamp": "2025-10-18T09:00:00"},
+    {"code": "temperature", "label": "Temp", "value": 36.8, "unit": "°C", "timestamp": "2025-10-18T09:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 17.0, "unit": "breaths/min", "timestamp": "2025-10-18T09:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 98.0, "unit": "%", "timestamp": "2025-10-18T09:00:00"}
+  ],
+  "labs": [
+    {"name": "Magnesium", "value": 1.3, "unit": "mg/dL", "timestamp": "2025-10-18T09:00:00", "reference_range": "1.7–2.2"},
+    {"name": "Potassium", "value": 3.4, "unit": "mmol/L", "timestamp": "2025-10-18T09:00:00", "reference_range": "3.5–5.0"},
+    {"name": "Calcium", "value": 8.8, "unit": "mg/dL", "timestamp": "2025-10-18T09:00:00", "reference_range": "8.6–10.2"}
+  ],
+  "meds": [
+    {"name": "Magnesium Sulfate", "dose": "2 g IV", "route": "IV", "frequency": "once", "start_time": "2025-10-18T09:30:00"},
+    {"name": "Normal Saline", "dose": "100 mL/hr", "route": "IV", "frequency": "continuous", "start_time": "2025-10-18T09:00:00"}
+  ],
+  "imaging": [],
+  "events": [
+    {"timestamp": "2025-10-18T08:00:00", "type": "Cardiac Monitoring", "value": "Normal", "details": "Normal sinus rhythm"},
+    {"timestamp": "2025-10-18T09:30:00", "type": "Infusion Started", "value": null, "details": "Magnesium Sulfate IV"},
+    {"timestamp": "2025-10-18T10:00:00", "type": "Response", "value": null, "details": "No arrhythmias observed"}
+  ],
+  "nurse_note": "1. Feeding: Weight: 82 kg, Height: 178 cm, BMI: 25.9, Nutritional status: Normal, Caloric requirement: 2200 kcal/day, Protein requirement: 70 g/day, Planned route: Oral, Fluid tolerance: unrestricted, GI function: normal bowel sounds, no nausea/vomiting/distension, Aspiration risk: Low, Labs: Mg 1.3 mg/dL, K⁺ 3.4 mmol/L, Ca²⁺ 8.8 mg/dL, Creatinine 1.0 mg/dL, Initial Plan: Magnesium replacement ongoing. 2. Analgesia: Pain assessment method: Numeric, Current pain score: 0/10, Analgesics prescribed: None, Dose/route: N/A, Comorbidities/organ function: normal, Risk of over/under-sedation: Low, Initial Plan: Monitor as needed. 3. Sedation: Sedation scale: RASS, Target sedation level: Alert, Medications/doses: None, Mechanical ventilation: No, Planned sedation interruption: N/A, Contraindications: N/A, Initial Plan: Not indicated. 4. Thromboprophylaxis: DVT/PE risk: Low, Bleeding risk: Low, Renal function: Normal, Mobility: Ambulating, Method: Mechanical not indicated, Initial Plan: Encourage mobility. 5. Head-Up Position: Mechanical ventilation: No, Aspiration risk: Low, Hemodynamic stability: Stable, Pressure injury risk: Low, Recommended angle: 30°, Initial Plan: Maintain HOB 30°. 6. Ulcer Prophylaxis: Stress ulcer risk: Low, Mechanical ventilation: No, Coagulopathy: No, Prior GI history: None, Medication/dose: N/A, Contraindications: N/A, Initial Plan: Not indicated. 7. Glycemic Control: History of diabetes: No, Target glucose range: 80–140 mg/dL, Nutritional intake: Oral diet, Organ function: Normal, Risk of hypo/hyperglycemia: Low, Monitoring frequency: q4h, Initial Plan: Monitor blood glucose. 8. Spontaneous Breathing Trial (SBT): Ventilatory parameters: Spontaneous, Hemodynamic stability: Stable, Sedation level: Alert, Oxygenation status: SpO₂ 98% RA, Readiness for weaning: N/A, Initial Plan: N/A. 9. Bowel Movement: Baseline function: Normal, Prior constipation/diarrhea: None, Medications affecting motility: None, Nutrition: Oral diet, Planned interventions: None, Initial Plan: Monitor. 10. Indwelling Catheter: Catheter present: No, Indication: N/A, Urine output monitoring: Adequate, Risk of infection: Low, Criteria for removal: N/A, Initial Plan: Continue monitoring. 11. Drug De-escalation: Current medications reviewed: Yes, Drugs considered unnecessary: None, Potential interactions: None, Organ function/infection: Normal, Risk-benefit of continuing vs stopping: Continue, Initial Plan: Continue current therapy."
+}
+
+,
+  {
+  "patient_id": "P006",
+  "pseudo_name": "Rana Hassan",
+  "bed": "22A",
+  "sex": "F",
+  "date_of_birth": "1962-02-10T14:45:00",
+  "admission_dx": "Sepsis secondary to UTI",
+  "last_update": "2025-10-18T08:00:00",
+  "vitals": [
+    {"code": "heart_rate", "label": "HR", "value": 110.0, "unit": "bpm", "timestamp": "2025-10-18T08:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 100.0, "unit": "mmHg", "timestamp": "2025-10-18T08:00:00"},
+    {"code": "bp_diastolic", "label": "DBP", "value": 65.0, "unit": "mmHg", "timestamp": "2025-10-18T08:00:00"},
+    {"code": "temperature", "label": "Temp", "value": 38.5, "unit": "°C", "timestamp": "2025-10-18T08:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 24.0, "unit": "breaths/min", "timestamp": "2025-10-18T08:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 95.0, "unit": "%", "timestamp": "2025-10-18T08:00:00"}
+  ],
+  "labs": [
+    {"name": "WBC", "value": 16.2, "unit": "x10^3/uL", "timestamp": "2025-10-18T08:00:00", "reference_range": "4.0–11.0"},
+    {"name": "Lactate", "value": 2.8, "unit": "mmol/L", "timestamp": "2025-10-18T08:00:00", "reference_range": "0.5–2.2"},
+    {"name": "Creatinine", "value": 1.4, "unit": "mg/dL", "timestamp": "2025-10-18T08:00:00", "reference_range": "0.6–1.3"}
+  ],
+  "meds": [
+    {"name": "Meropenem", "dose": "1 g IV q8h", "route": "IV", "frequency": "q8h", "start_time": "2025-10-18T06:00:00"},
+    {"name": "Norepinephrine", "dose": "0.05 mcg/kg/min", "route": "IV", "frequency": "continuous", "start_time": "2025-10-18T07:00:00"},
+    {"name": "Paracetamol", "dose": "1 g IV q6h", "route": "IV", "frequency": "q6h", "start_time": "2025-10-18T06:00:00"}
+  ],
+  "imaging": [
+    {"modality": "Abdominal Ultrasound", "datetime": "2025-10-18T06:30:00", "report_summary": "No abscess formation, kidneys mildly enlarged"}
+  ],
+  "events": [
+    {"timestamp": "2025-10-18T07:00:00", "type": "Fluid Resuscitation", "value": null, "details": "Normal saline 500 mL bolus"},
+    {"timestamp": "2025-10-18T07:15:00", "type": "MAP", "value": 75, "details": null},
+    {"timestamp": "2025-10-18T07:30:00", "type": "Vasopressor Started", "value": null, "details": "Norepinephrine infusion"}
+  ],
+  "nurse_note": "1. Feeding: Weight: 70 kg, Height: 160 cm, BMI: 27.3, Nutritional status: Normal, Caloric requirement: 2000 kcal/day, Protein requirement: 65 g/day, Planned route: Oral, Fluid tolerance: 500 mL NS bolus given, GI function: normal bowel sounds, no nausea/vomiting/distension, Aspiration risk: Low, Labs: WBC 16.2 x10³/uL, Lactate 2.8 mmol/L, Creatinine 1.4 mg/dL, Initial Plan: Maintain hydration and monitor labs. 2. Analgesia: Pain assessment method: Numeric, Current pain score: 2/10, Analgesics prescribed: Paracetamol, Dose/route: 1 g IV q6h, Comorbidities/organ function: Mild AKI, Risk of over/under-sedation: Low, Initial Plan: PRN analgesia, monitor response. 3. Sedation: Sedation scale: RASS, Target sedation level: Alert, Medications/doses: None, Mechanical ventilation: No, Planned sedation interruption: N/A, Contraindications: N/A, Initial Plan: Monitor mental status. 4. Thromboprophylaxis: DVT/PE risk: Moderate, Bleeding risk: Low, Renal function: Mildly impaired, Mobility: Ambulating with assistance, Method: Mechanical if needed, Initial Plan: Encourage mobilization. 5. Head-Up Position: Mechanical ventilation: No, Aspiration risk: Low, Hemodynamic stability: Stable, Pressure injury risk: Low, Recommended angle: 30°, Initial Plan: Maintain HOB 30°. 6. Ulcer Prophylaxis: Stress ulcer risk: Moderate, Mechanical ventilation: No, Coagulopathy: No, Prior GI history: None, Medication/dose: None, Contraindications: N/A, Initial Plan: Monitor. 7. Glycemic Control: History of diabetes: No, Target glucose range: 80–140 mg/dL, Nutritional intake: Oral diet, Organ function: Mild AKI, Risk of hypo/hyperglycemia: Low, Monitoring frequency: q4h, Initial Plan: Monitor glucose. 8. Spontaneous Breathing Trial (SBT): Ventilatory parameters: Spontaneous, Hemodynamic stability: Stable, Sedation level: Alert, Oxygenation status: SpO₂ 95% RA, Readiness for weaning: N/A, Initial Plan: N/A. 9. Bowel Movement: Baseline function: Normal, Prior constipation/diarrhea: None, Medications affecting motility: None, Nutrition: Oral diet, Planned interventions: Monitor, Initial Plan: Maintain routine. 10. Indwelling Catheter: Catheter present: No, Indication: N/A, Urine output monitoring: Adequate, Risk of infection: Low, Criteria for removal: N/A, Initial Plan: Continue monitoring. 11. Drug De-escalation: Current medications reviewed: Yes, Drugs considered unnecessary: None, Potential interactions: None, Organ function/infection: Mild AKI, Risk-benefit of continuing vs stopping: Continue, Initial Plan: Maintain current therapy."
+}
+
+,
+  {
+  "patient_id": "P007",
+  "pseudo_name": "Ali Farid",
+  "bed": "26C",
+  "sex": "M",
+  "date_of_birth": "1955-09-11T07:30:00",
+  "admission_dx": "Acute exacerbation of COPD",
+  "last_update": "2025-10-18T07:00:00",
+  "vitals": [
+    {"code": "heart_rate", "label": "HR", "value": 105.0, "unit": "bpm", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 130.0, "unit": "mmHg", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "temperature", "label": "Temp", "value": 37.8, "unit": "°C", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 28.0, "unit": "breaths/min", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 90.0, "unit": "%", "timestamp": "2025-10-18T06:00:00"}
+  ],
+  "labs": [
+    {"name": "ABG_pH", "value": 7.30, "unit": "pH", "timestamp": "2025-10-18T06:00:00", "reference_range": "7.35–7.45"},
+    {"name": "ABG_CO2", "value": 60, "unit": "mmHg", "timestamp": "2025-10-18T06:00:00", "reference_range": "35–45"},
+    {"name": "ABG_PO2", "value": 65, "unit": "mmHg", "timestamp": "2025-10-18T06:00:00", "reference_range": "80–100"},
+    {"name": "HCO3", "value": 25, "unit": "mmol/L", "timestamp": "2025-10-18T06:00:00", "reference_range": "22–26"}
+  ],
+  "meds": [
+    {"name": "Methylprednisolone", "dose": "40 mg IV q8h", "route": "IV", "frequency": "q8h", "start_time": "2025-10-18T06:00:00"},
+    {"name": "Salbutamol Nebulization", "dose": "2.5 mg q4h", "route": "Inhaled", "frequency": "q4h", "start_time": "2025-10-18T06:30:00"},
+    {"name": "Oxygen Therapy", "dose": "2 L/min via nasal cannula", "route": "Inhaled", "frequency": "continuous", "start_time": "2025-10-18T06:00:00"}
+  ],
+  "imaging": [
+    {"modality": "Chest X-ray", "datetime": "2025-10-18T06:00:00", "report_summary": "Hyperinflated lungs, no consolidation"}
+  ],
+  "events": [
+    {"timestamp": "2025-10-18T06:30:00", "type": "Nebulization", "value": null, "details": "Given, improved SpO₂ to 92%"},
+    {"timestamp": "2025-10-18T07:00:00", "type": "ABG Repeat", "value": null, "details": "Pending"}
+  ],
+  "nurse_note": "1. Feeding: weight N/A | height N/A | BMI N/A; nutritional status: □ Normal; caloric requirement N/A; protein requirement N/A; planned route: □ Oral; fluid tolerance: unrestricted; GI function: normal bowel sounds, no nausea or vomiting; aspiration risk: □ Low; relevant labs: ABG pH 7.30, CO₂ 60 mmHg, PO₂ 65 mmHg, HCO₃ 25 mmol/L; initial plan: continue monitoring nutrition and ABG. 2. Analgesia: pain assessment: □ Numeric; current pain score N/A; analgesics: none; comorbidities/organ function: COPD, stable renal; risk of over/under-sedation: low; initial plan: monitor for discomfort. 3. Sedation: sedation scale N/A; target level N/A; medications: none; mechanical ventilation: □ No; planned sedation interruption: □ N/A; contraindications: N/A; initial plan: monitor for dyspnea or agitation. 4. Thromboprophylaxis: DVT/PE risk: □ Moderate; bleeding risk: □ Low; renal function: normal; mobility: patient ambulating with assistance; method: □ Mechanical if immobile; initial plan: encourage ambulation. 5. Head-Up Position: mechanical ventilation: □ No; aspiration risk: □ Low; hemodynamic stability: □ Stable; pressure injury risk: □ Low; recommended angle: 30°; initial plan: maintain semi-recumbent position. 6. Ulcer Prophylaxis: stress ulcer risk: □ Low; mechanical ventilation: □ No; coagulopathy: □ No; prior GI history: none; medication: none; contraindications: N/A; initial plan: monitor for GI symptoms. 7. Glycemic Control: diabetes: □ No; target glucose: 70–140 mg/dL; nutritional intake: oral; organ function: normal; risk of hypo/hyperglycemia: low; monitoring: q4h; initial plan: continue routine monitoring. 8. Spontaneous Breathing Trial (SBT): ventilatory parameters: on 2 L/min O₂; hemodynamic stability: □ Stable; sedation level: none; oxygenation: SpO₂ 90–92%; readiness for weaning: □ N/A; initial plan: continue O₂, monitor RR. 9. Bowel Movement: baseline function: normal; prior constipation/diarrhea: none; medications affecting motility: none; nutrition: oral diet; planned interventions: monitor; initial plan: continue routine care. 10. Indwelling Catheter: catheter present: □ No; urine output: adequate; risk of infection: □ Low; criteria for removal: N/A; initial plan: monitor hydration and output. 11. Drug De-escalation: current medications reviewed: □ Yes; drugs considered unnecessary: none; potential interactions: N/A; organ/infection considerations: COPD, sepsis risk; risk-benefit: medications continue; initial plan: continue current therapy."
+}
+
+,
+  {
+  "patient_id": "P008",
+  "pseudo_name": "Fatima Saleh",
+  "bed": "5A",
+  "sex": "F",
+  "date_of_birth": "1945-01-12T05:30:00",
+  "admission_dx": "Septic shock secondary to pneumonia",
+  "last_update": "2025-10-18T06:00:00",
+  "vitals": [
+    {"code": "heart_rate", "label": "HR", "value": 125.0, "unit": "bpm", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 85.0, "unit": "mmHg", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "temperature", "label": "Temp", "value": 39.1, "unit": "°C", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 32.0, "unit": "breaths/min", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 88.0, "unit": "%", "timestamp": "2025-10-18T06:00:00"}
+  ],
+  "labs": [
+    {"name": "WBC", "value": 21.0, "unit": "x10^3/uL", "timestamp": "2025-10-18T06:00:00", "reference_range": "4.0–11.0"},
+    {"name": "Lactate", "value": 5.0, "unit": "mmol/L", "timestamp": "2025-10-18T06:00:00", "reference_range": "0.5–2.2"},
+    {"name": "Creatinine", "value": 2.1, "unit": "mg/dL", "timestamp": "2025-10-18T06:00:00", "reference_range": "0.6–1.3"}
+  ],
+  "meds": [
+    {"name": "Norepinephrine", "dose": "0.15 mcg/kg/min", "route": "IV continuous", "frequency": "continuous", "start_time": "2025-10-18T05:30:00"},
+    {"name": "Meropenem", "dose": "1 g IV q8h", "route": "IV", "frequency": "q8h", "start_time": "2025-10-18T05:00:00"},
+    {"name": "Vancomycin", "dose": "1 g IV q12h", "route": "IV", "frequency": "q12h", "start_time": "2025-10-18T05:00:00"},
+    {"name": "Hydrocortisone", "dose": "50 mg IV q6h", "route": "IV", "frequency": "q6h", "start_time": "2025-10-18T05:00:00"}
+  ],
+  "imaging": [
+    {"modality": "Chest X-ray", "datetime": "2025-10-17T23:00:00", "report_summary": "Bilateral consolidation, consistent with pneumonia"}
+  ],
+  "events": [
+    {"timestamp": "2025-10-18T05:00:00", "type": "Fluid Bolus", "value": null, "details": "Normal saline 1000 mL"},
+    {"timestamp": "2025-10-18T05:30:00", "type": "Vasopressor Titration", "value": null, "details": "Increased norepinephrine to maintain MAP ≥65"}
+  ],
+  "nurse_note": "Feeding: weight 55 kg | height 160 cm | BMI 21.5; nutritional status: Normal; caloric requirement 1800 kcal/day; protein 60 g/day; planned route: Enteral; fluid tolerance: receiving IV fluids, 1000 mL NS bolus; GI function: bowel sounds present, no vomiting; aspiration risk: High; labs: WBC 21 x10³/uL, lactate 5 mmol/L, creatinine 2.1 mg/dL; plan: continue enteral feeding as tolerated. 2. Analgesia: pain assessment: Behavioral; pain score 2/10; analgesics: fentanyl IV continuous; dose: per protocol; renal impairment considered; risk of over/under-sedation: high; plan: monitor sedation/analgesia closely. 3. Sedation: scale: RASS; target: -4 to -5; medications: propofol + fentanyl IV continuous; mechanical ventilation: Yes; planned interruption: No; hemodynamically unstable; plan: maintain sedation for ventilator tolerance. 4. Thromboprophylaxis: DVT/PE risk: High; bleeding risk: Moderate; renal function impaired; mobility: none; method: mechanical + pharmacologic when stable; plan: maintain prophylaxis. 5. Head-Up Position: mechanical ventilation: Yes; aspiration risk: High; hemodynamic: Unstable; pressure injury risk: High; recommended angle: 30°; plan: semi-recumbent. 6. Ulcer Prophylaxis: stress ulcer risk: High; ventilated: Yes; coagulopathy: No; prior GI: none; medication: PPI; plan: continue prophylaxis. 7. Glycemic Control: diabetes: No; target 140–180 mg/dL; nutrition: enteral; renal impairment; risk: High; monitoring: q1–2h; plan: monitor and titrate insulin if needed. 8. Spontaneous Breathing Trial (SBT): ventilatory: intubated, FiO₂ 0.8; hemodynamic: Unstable; sedation: deep; oxygenation: SpO₂ 88%; readiness: No; plan: continue ventilation, prone if indicated. 9. Bowel Movement: baseline: regular; opioids; nutrition: enteral; interventions: monitor, laxatives PRN; plan: maintain function. 10. Indwelling Catheter: Yes; indication: urine monitoring; infection risk: High; removal: when stable; plan: maintain aseptic technique. 11. Drug De-escalation: medications reviewed: Yes; unnecessary drugs: none; interactions: vancomycin + renal; organ considerations: renal; risk-benefit: continue antibiotics + vasopressors; plan: follow sepsis protocol."
+}
+
+,
+  {
+  "patient_id": "P009",
+  "pseudo_name": "Hassan Youssef",
+  "bed": "8C",
+  "sex": "M",
+  "date_of_birth": "1968-11-22T20:00:00",
+  "admission_dx": "ARDS secondary to COVID-19",
+  "last_update": "2025-10-18T06:00:00",
+  "vitals": [
+    {"code": "heart_rate", "label": "HR", "value": 118.0, "unit": "bpm", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 95.0, "unit": "mmHg", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 30.0, "unit": "breaths/min", "timestamp": "2025-10-18T06:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 86.0, "unit": "%", "timestamp": "2025-10-18T06:00:00"}
+  ],
+  "labs": [
+    {"name": "PaO2/FiO2 ratio", "value": 90, "unit": "mmHg", "timestamp": "2025-10-18T06:00:00", "reference_range": "300–500"},
+    {"name": "CRP", "value": 180, "unit": "mg/L", "timestamp": "2025-10-18T06:00:00", "reference_range": "0–10"},
+    {"name": "D-dimer", "value": 1.8, "unit": "mg/L FEU", "timestamp": "2025-10-18T06:00:00", "reference_range": "<0.5"}
+  ],
+  "meds": [
+    {"name": "Propofol", "dose": "20 mcg/kg/min", "route": "IV continuous", "frequency": "continuous", "start_time": "2025-10-18T04:00:00"},
+    {"name": "Fentanyl", "dose": "50 mcg/hr", "route": "IV continuous", "frequency": "continuous", "start_time": "2025-10-18T04:00:00"},
+    {"name": "Cisatracurium", "dose": "5 mcg/kg/min", "route": "IV continuous", "frequency": "continuous", "start_time": "2025-10-18T04:00:00"},
+    {"name": "Dexamethasone", "dose": "6 mg IV daily", "route": "IV", "frequency": "daily", "start_time": "2025-10-18T06:00:00"}
+  ],
+  "imaging": [
+    {"modality": "Chest CT", "datetime": "2025-10-17T22:00:00", "report_summary": "Diffuse bilateral ground-glass opacities, consistent with ARDS"}
+  ],
+  "events": [
+    {"timestamp": "2025-10-18T04:00:00", "type": "Prone Positioning", "details": "Started at 04:00", "value": null},
+    {"timestamp": "2025-10-18T05:30:00", "type": "ABG Check", "details": "PaO₂ improved from 55 to 70 mmHg", "value": null}
+  ],
+  "nurse_note": "1. Feeding: weight 70 kg | height 175 cm | BMI 22.9; nutritional status: Normal; caloric requirement 2000 kcal/day; protein 80 g/day; planned route: Enteral; fluid tolerance: IV fluids ongoing; GI function: bowel sounds present, no vomiting; aspiration risk: High; labs: PaO₂/FiO₂ 90 mmHg, CRP 180 mg/L, D-dimer 1.8 mg/L FEU; plan: continue enteral feeding as tolerated. 2. Analgesia: pain assessment: Behavioral; pain score 0/10 (sedated); analgesics: fentanyl IV continuous 50 mcg/hr; renal/hepatic function stable; risk of over/under-sedation: High; plan: monitor continuously. 3. Sedation: scale: RASS -5; target: deep sedation; medications: propofol 20 mcg/kg/min IV, cisatracurium 5 mcg/kg/min IV; mechanical ventilation: Yes; planned interruption: No; organ considerations: hemodynamically unstable; plan: maintain deep sedation for ventilator synchrony. 4. Thromboprophylaxis: DVT/PE risk: High; bleeding risk: Moderate; renal function stable; mobility: None; method: Mechanical compression; plan: continue prophylaxis. 5. Head-Up Position: mechanical ventilation: Yes; aspiration risk: High; hemodynamic: Unstable; pressure injury risk: High; recommended angle: 30°; plan: semi-recumbent, reposition PRN. 6. Ulcer Prophylaxis: stress ulcer risk: High; ventilated: Yes; coagulopathy: No; medication: PPI; plan: continue prophylaxis. 7. Glycemic Control: diabetes: No; target 140–180 mg/dL; nutrition: enteral; renal/hepatic: stable; risk: High; monitoring: q1h; plan: titrate insulin as needed. 8. SBT: ventilatory: intubated, FiO₂ 0.8; hemodynamic: Unstable; sedation: deep; oxygenation: SpO₂ 86%; readiness: No; plan: continue ventilation, prone positioning ongoing. 9. Bowel Movement: baseline: regular; sedation/analgesics may slow; nutrition: enteral; plan: monitor, laxatives PRN. 10. Indwelling Catheter: Yes; indication: urine output monitoring; infection risk: High; removal: when stable; plan: maintain aseptic technique. 11. Drug De-escalation: medications reviewed: Yes; unnecessary drugs: None; interactions: minimal; organ considerations: hemodynamically unstable; plan: continue critical meds."
+}
+
+,
+  {
+  "patient_id": "P009",
+  "pseudo_name": "Ahmad Nasser",
+  "bed": "12B",
+  "sex": "M",
+  "date_of_birth": "1960-07-22T08:00:00",
+  "admission_dx": "Pulmonary Tuberculosis (Active)",
+  "last_update": "2025-11-01T09:00:00",
+  "vitals": [
+    {"code": "heart_rate", "label": "HR", "value": 92.0, "unit": "bpm", "timestamp": "2025-11-01T09:00:00"},
+    {"code": "bp_systolic", "label": "SBP", "value": 130.0, "unit": "mmHg", "timestamp": "2025-11-01T09:00:00"},
+    {"code": "temperature", "label": "Temp", "value": 37.8, "unit": "°C", "timestamp": "2025-11-01T09:00:00"},
+    {"code": "respiratory_rate", "label": "RR", "value": 20.0, "unit": "breaths/min", "timestamp": "2025-11-01T09:00:00"},
+    {"code": "spo2", "label": "SpO₂", "value": 95.0, "unit": "%", "timestamp": "2025-11-01T09:00:00"}
+  ],
+  "labs": [
+    {"name": "WBC", "value": 8.0, "unit": "x10^3/uL", "timestamp": "2025-11-01T09:00:00", "reference_range": "4.0–11.0"},
+    {"name": "Hemoglobin", "value": 12.0, "unit": "g/dL", "timestamp": "2025-11-01T09:00:00", "reference_range": "13.5–17.5"},
+    {"name": "Platelets", "value": 250.0, "unit": "x10^3/uL", "timestamp": "2025-11-01T09:00:00", "reference_range": "150–400"}
+  ],
+  "meds": [
+    {"name": "Rifampicin", "dose": "600 mg PO daily", "route": "oral", "frequency": "daily", "start_time": "2025-11-01T08:00:00"},
+    {"name": "Isoniazid", "dose": "300 mg PO daily", "route": "oral", "frequency": "daily", "start_time": "2025-11-01T08:00:00"},
+    {"name": "Pyrazinamide", "dose": "1500 mg PO daily", "route": "oral", "frequency": "daily", "start_time": "2025-11-01T08:00:00"},
+    {"name": "Ethambutol", "dose": "1200 mg PO daily", "route": "oral", "frequency": "daily", "start_time": "2025-11-01T08:00:00"}
+  ],
+  "imaging": [
+    {"modality": "Chest X-ray", "datetime": "2025-10-30T10:00:00", "report_summary": "Apical cavitary lesion in right upper lobe consistent with active TB"}
+  ],
+  "events": [
+    {"timestamp": "2025-11-01T08:00:00", "type": "Medication Started", "value": null, "details": "Started first-line anti-TB therapy"},
+    {"timestamp": "2025-11-01T08:15:00", "type": "Isolation Precaution", "value": null, "details": "Patient placed on airborne isolation"}
+  ],
+  "nurse_note": "Patient reports chronic cough and night sweats for past 2 months. Weight loss of 5 kg over last month. No acute respiratory distress. Oxygen supplementation not required. Labs show mild anemia (Hb 12 g/dL), WBC within normal limits. Patient started on standard anti-tuberculosis regimen (RIPE). Continue monitoring liver function tests and adherence to medication. Educate patient on infection control, airborne precautions, and importance of completing therapy. Encourage nutrition and hydration. No acute complications at this time."
+}
+
+]
